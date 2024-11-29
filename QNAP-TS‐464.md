@@ -1,0 +1,1 @@
+Ordered a Qnap 4-bay NAS and started playing with it. My old Synology DS216Play was showing its age and I really needed an Intel CPU to run containers.
